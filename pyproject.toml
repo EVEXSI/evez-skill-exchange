@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evez-skill-exchange"
+version = "0.1.0"
+description = "EVEZ SKILL EXCHANGE - provenance-aware valuation of agent upgrades: an upgrade earns its installation through demonstrated performance, not the enthusiasm of its README."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Steven V. Crawford-Maggard / EvezArt" }]
+keywords = ["agent-skills", "valuation", "provenance", "metamorphic", "evez"]
+
+[project.scripts]
+skill-exchange = "evez_skill_exchange.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evez_skill_exchange*"]
